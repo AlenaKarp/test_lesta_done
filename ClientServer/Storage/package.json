@@ -1,0 +1,8 @@
+{
+    "name": "storage",
+    "displayName": "Storage",
+    "version": "1.0.0",
+    "unity": "2020.1",
+    "description": "",
+    "dependencies": {}
+}

@@ -1,0 +1,17 @@
+{
+    "name": "Client",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9e759c4e2663449d78732b9d15bb75f2",
+        "GUID:bafc1a92ff302465bbfa11324acc5ce3"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
